@@ -285,7 +285,7 @@ namespace Gothic_II_Addon {
       numAlloc = startSize;
       array = 0;
       if( startSize > 0 )
-        array = new T()[startSize];
+        array = new T[startSize]);
       SetCompare( zArraySortDefaultCompare );
     }
 
@@ -337,7 +337,7 @@ namespace Gothic_II_Addon {
         return;
       }
       if( numAlloc > numInArray ) {
-        T* newArray = new T()[numInArray];
+        T* newArray = new T[numInArray];
         for( int i = 0; i < numInArray; i++ )
           newArray[i] = array[i];
         delete[] array;
